@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cường Dev • Kho App PC Miễn Phí &amp; Mã Nguồn Mở</title>
+  <meta
+    name="description"
+    content="Kho phần mềm & tiện ích PC miễn phí 100%, mã nguồn mở trên GitHub của dao-phu-cuong. Tải trực tiếp file .exe sạch, không quảng cáo."
+  />
+  <meta property="og:title" content="Cường Dev • Kho App Free & Mã Nguồn Mở" />
+  <meta
+    property="og:description"
+    content="Tải miễn phí toàn bộ ứng dụng & tiện ích Windows tự code trên GitHub (không quảng cáo, mã nguồn công khai)."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#050811" />
+  <link rel="icon" type="image/png" href="assets/avatar.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <main class="container">
+    <header class="hero">
+      <div class="avatar-wrap">
+        <img
+          src="assets/avatar.png"
+          alt="Cường Dev • App Free"
+          class="avatar-img"
+          onerror="this.src='assets/soundcore-pc.png'"
+        />
+      </div>
+      <div class="hero-kicker">
+        <span class="dot-live" aria-hidden="true"></span>
+        <span>OPEN SOURCE APP HUB • GITHUB.COM/DAO-PHU-CUONG</span>
+      </div>
+      <h1 id="brand-name">Cường Dev • App Free</h1>
+      <p id="brand-tagline">
+        Kho phần mềm &amp; công cụ PC tự code — 100% miễn phí, mã nguồn mở trên GitHub, không quảng cáo.
+      </p>
+
+      <div class="trust-pills">
+        <span class="pill">Miễn phí 100%</span>
+        <span class="pill">Mã nguồn mở (GitHub)</span>
+        <span class="pill">Không quảng cáo · Sạch 100%</span>
+      </div>
+
+      <div class="hero-actions">
+        <a
+          class="btn btn-secondary btn-sm"
+          href="https://github.com/dao-phu-cuong"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.03 11.03 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+          </svg>
+          Trang GitHub chính thức
+        </a>
+        <button type="button" class="btn btn-ghost btn-sm" id="copy-hub-btn">
+          📋 Copy link trang này gửi sang PC
+        </button>
+      </div>
+    </header>
+
+    <section class="mobile-banner" aria-label="Hướng dẫn tải từ TikTok">
+      <div class="mobile-banner-icon" aria-hidden="true">💻</div>
+      <div>
+        <strong>Đang mở từ điện thoại trên TikTok?</strong>
+        Các app Windows chạy trực tiếp trên máy tính. Hãy bấm <strong>Copy link gửi sang PC</strong> (dán vào Zalo Cloud của tôi / Messenger) hoặc bấm <strong>⋯</strong> góc trên → <strong>Mở bằng trình duyệt</strong> để tải nhanh nhất!
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Tìm tên phần mềm (VD: Soundcore...)"
+          aria-label="Tìm tên phần mềm"
+        />
+      </div>
+      <div class="section-count" id="app-count">1 phần mềm miễn phí</div>
+    </div>
+
+    <section class="app-list" id="app-list" aria-live="polite"></section>
+
+    <section class="upcoming-card">
+      <h3>🚀 Đang phát triển thêm nhiều App &amp; Tool miễn phí mới</h3>
+      <p>
+        Theo dõi kênh TikTok để nhận thông báo ngay khi ra mắt phần mềm mới, hoặc bình luận ý tưởng công cụ bạn muốn mình code miễn phí nhé!
+      </p>
+    </section>
+
+    <footer class="footer">
+      <div>
+        Lưu trữ trực tiếp trên <strong>GitHub Pages</strong> • Mã nguồn công khai tại
+        <a href="https://github.com/dao-phu-cuong" target="_blank" rel="noopener noreferrer">
+          github.com/dao-phu-cuong
+        </a>
+      </div>
+      <div>Toàn bộ file tải xuống đều đi thẳng từ GitHub Releases chính chủ.</div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="apps.js"></script>
+  <script>
+    (function () {
+      const apps = window.APPS || [];
+      const cfg = window.APP_HUB_CONFIG || {};
+      const listEl = document.getElementById("app-list");
+      const countEl = document.getElementById("app-count");
+      const searchEl = document.getElementById("search-input");
+      const toastEl = document.getElementById("toast");
+      let toastTimer = null;
+
+      function showToast(message) {
+        toastEl.textContent = message;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2800);
+      }
+
+      async function copyText(text, successMsg) {
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(text);
+          } else {
+            const ta = document.createElement("textarea");
+            ta.value = text;
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+          }
+          showToast(successMsg);
+        } catch (err) {
+          showToast("Không tự copy được — hãy sao chép thanh địa chỉ nhé!");
+        }
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function renderApps(keyword) {
+        const q = (keyword || "").trim().toLowerCase();
+        const filtered = apps.filter((app) => {
+          if (!q) return true;
+          const haystack = [
+            app.name,
+            app.summary,
+            app.categoryLabel,
+            app.platform,
+            ...(app.highlights || [])
+          ]
+            .join(" ")
+            .toLowerCase();
+          return haystack.includes(q);
+        });
+
+        countEl.textContent =
+          filtered.length === 1
+            ? "1 phần mềm miễn phí"
+            : `${filtered.length} phần mềm miễn phí`;
+
+        if (filtered.length === 0) {
+          listEl.innerHTML =
+            '<div class="upcoming-card"><h3>Không tìm thấy phần mềm phù hợp</h3><p>Thử từ khóa khác hoặc xóa ô tìm kiếm để xem toàn bộ danh sách.</p></div>';
+          return;
+        }
+
+        listEl.innerHTML = filtered
+          .map((app) => {
+            const highlightsHtml = (app.highlights || [])
+              .map(
+                (item) =>
+                  `<li><span class="check" aria-hidden="true">✓</span><span>${escapeHtml(
+                    item
+                  )}</span></li>`
+              )
+              .join("");
+
+            return `
+              <article class="app-card" id="${escapeHtml(app.id)}">
+                <div class="app-top">
+                  <img
+                    class="app-icon"
+                    src="${escapeHtml(app.icon)}"
+                    alt="${escapeHtml(app.name)}"
+                    loading="lazy"
+                  />
+                  <div class="app-title-group">
+                    <div class="app-title-row">
+                      <h2>${escapeHtml(app.name)}</h2>
+                      <span class="badge badge-ver">${escapeHtml(app.version)}</span>
+                      ${
+                        app.badge
+                          ? `<span class="badge badge-new">${escapeHtml(app.badge)}</span>`
+                          : ""
+                      }
+                    </div>
+                    <div class="app-meta">
+                      <span>🖥️ ${escapeHtml(app.platform)}</span>
+                      <span>📦 ${escapeHtml(app.size)}</span>
+                      <span>⚖️ ${escapeHtml(app.license)}</span>
+                    </div>
+                  </div>
+                </div>
+
+                <p class="app-summary">${escapeHtml(app.summary)}</p>
+
+                <ul class="highlights">${highlightsHtml}</ul>
+
+                <div class="btn-grid">
+                  <a
+                    class="btn btn-primary"
+                    href="${escapeHtml(app.downloadUrl)}"
+                    rel="noopener noreferrer"
+                  >
+                    ⬇ Tải trực tiếp (${escapeHtml(app.size)})
+                  </a>
+                  <a
+                    class="btn btn-secondary"
+                    href="${escapeHtml(app.repoUrl)}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    &lt;/&gt; Xem mã nguồn GitHub
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn-ghost btn-full"
+                    data-copy-url="${escapeHtml(app.releaseUrl)}"
+                    data-copy-label="${escapeHtml(app.name)}"
+                  >
+                    📤 Copy link tải ${escapeHtml(app.name)} gửi sang máy tính
+                  </button>
+                </div>
+
+                ${
+                  app.virustotalTip
+                    ? `
+                      <details class="note-box">
+                        <summary>
+                          <span>🛡️ Minh bạch bảo mật &amp; cách mở nếu Windows SmartScreen hỏi</span>
+                          <span>▾</span>
+                        </summary>
+                        <p>${escapeHtml(app.virustotalTip)}</p>
+                      </details>
+                    `
+                    : ""
+                }
+              </article>
+            `;
+          })
+          .join("");
+      }
+
+      document.getElementById("copy-hub-btn").addEventListener("click", () => {
+        copyText(
+          cfg.hubUrl || window.location.href,
+          "Đã copy link kho App! Dán vào Zalo / Messenger để mở trên PC nhé."
+        );
+      });
+
+      listEl.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-copy-url]");
+        if (!btn) return;
+        const url = btn.getAttribute("data-copy-url");
+        const label = btn.getAttribute("data-copy-label");
+        copyText(url, `Đã copy link tải ${label}! Gửi sang PC là mở tải ngay.`);
+      });
+
+      searchEl.addEventListener("input", (e) => renderApps(e.target.value));
+      renderApps("");
+    })();
+  </script>
+</body>
+</html>
